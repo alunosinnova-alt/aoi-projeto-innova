@@ -1,0 +1,279 @@
+/* ==========================================================================
+   Estilos Gerais
+   ========================================================================== */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* ==========================================================================
+   Container do Título Extravagante
+   ========================================================================== */
+
+.titulo-container {
+    text-align: center;
+    margin: 40px 0;
+    font-size: 3rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -2px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 900px;
+}
+
+
+/* ==========================================================================
+   Animação das Letras Se Atropelando (Rápida e Alinhada)
+   ========================================================================== */
+
+.letra {
+    display: inline-block;
+    transform-origin: center;
+    /* Reduzido para 0.4s para vir mais depressa */
+    animation: caosInicial 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    opacity: 0;
+}
+
+
+/* Cores Primárias Alternadas */
+
+.azul {
+    color: #2563eb;
+    text-shadow: 0 0 10px rgba(37, 99, 235, 0.5);
+}
+
+.vermelho {
+    color: #dc2626;
+    text-shadow: 0 0 10px rgba(220, 38, 38, 0.5);
+}
+
+.amarelo {
+    color: #ca8a04;
+    text-shadow: 0 0 10px rgba(202, 138, 4, 0.5);
+}
+
+
+/* O frame de 100% garante que as letras terminem totalmente retas */
+
+@keyframes caosInicial {
+    0% {
+        transform: scale(4) rotate(120deg) translate(150px, -150px);
+        filter: blur(8px);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(0.6) rotate(-45deg) translate(-50px, 50px);
+        opacity: 1;
+    }
+    80% {
+        transform: scale(1.1) rotate(5deg);
+    }
+    100% {
+        transform: scale(1) rotate(0deg) translate(0, 0);
+        opacity: 1;
+    }
+}
+
+
+/* Linha do tempo: Atraso sequencial curto para as letras surgirem depressa */
+
+.letra:nth-child(1) {
+    animation-delay: 0.03s;
+}
+
+.letra:nth-child(2) {
+    animation-delay: 0.06s;
+}
+
+.letra:nth-child(3) {
+    animation-delay: 0.09s;
+}
+
+.letra:nth-child(4) {
+    animation-delay: 0.12s;
+}
+
+.letra:nth-child(5) {
+    animation-delay: 0.15s;
+}
+
+.letra:nth-child(6) {
+    animation-delay: 0.18s;
+}
+
+.letra:nth-child(7) {
+    animation-delay: 0.21s;
+}
+
+.letra:nth-child(8) {
+    animation-delay: 0.24s;
+}
+
+.letra:nth-child(9) {
+    animation-delay: 0.27s;
+}
+
+.letra:nth-child(10) {
+    animation-delay: 0.30s;
+}
+
+.letra:nth-child(11) {
+    animation-delay: 0.33s;
+}
+
+.letra:nth-child(12) {
+    animation-delay: 0.36s;
+}
+
+.letra:nth-child(13) {
+    animation-delay: 0.39s;
+}
+
+.letra:nth-child(14) {
+    animation-delay: 0.42s;
+}
+
+.letra:nth-child(15) {
+    animation-delay: 0.45s;
+}
+
+.letra:nth-child(16) {
+    animation-delay: 0.48s;
+}
+
+.letra:nth-child(17) {
+    animation-delay: 0.51s;
+}
+
+.letra:nth-child(18) {
+    animation-delay: 0.54s;
+}
+
+.letra:nth-child(19) {
+    animation-delay: 0.57s;
+}
+
+.letra:nth-child(20) {
+    animation-delay: 0.60s;
+}
+
+.letra:nth-child(21) {
+    animation-delay: 0.63s;
+}
+
+.letra:nth-child(22) {
+    animation-delay: 0.66s;
+}
+
+.letra:nth-child(23) {
+    animation-delay: 0.69s;
+}
+
+.letra:nth-child(24) {
+    animation-delay: 0.72s;
+}
+
+
+/* Espaçamento para as palavras */
+
+.espaco {
+    width: 20px;
+}
+
+
+/* ==========================================================================
+   Grid do Dashboard e Cards
+   ========================================================================== */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+    margin-top: 20px;
+}
+
+.card-time {
+    background-color: #1e293b;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    border: 1px solid #334155;
+    transition: transform 0.2s;
+}
+
+.card-time:hover {
+    transform: translateY(-5px);
+    border-color: #475569;
+}
+
+.header-time {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.nome-time {
+    font-size: 1.4rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* Barra de Probabilidade Minimalista */
+
+.progresso-container {
+    background-color: #334155;
+    border-radius: 20px;
+    height: 12px;
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.barra-progresso {
+    height: 100%;
+    border-radius: 20px;
+    transition: width 1s ease-out;
+}
+
+.porcentagem {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #38bdf8;
+}
+
+
+/* Informações Táticas Simples */
+
+.tatica-info {
+    font-size: 0.9rem;
+    color: #94a3b8;
+    line-height: 1.4;
+}
+
+.tatica-tag {
+    display: inline-block;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    margin-bottom: 8px;
+    font-weight: 600;
+}

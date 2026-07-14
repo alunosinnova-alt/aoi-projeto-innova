@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Preditivo - Copa do Mundo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Container do Título com Letras Coloridas e Alinhamento Reto -->
+    <div class="titulo-container">
+        <!-- Palavra: O -->
+        <span class="letra azul">O</span>
+
+        <div class="espaco"></div>
+
+        <!-- Palavra: evento -->
+        <span class="letra vermelho">e</span>
+        <span class="letra amarelo">v</span>
+        <span class="letra azul">e</span>
+        <span class="letra vermelho">n</span>
+        <span class="letra amarelo">t</span>
+        <span class="letra azul">o</span>
+
+        <div class="espaco"></div>
+
+        <!-- Palavra: que -->
+        <span class="letra vermelho">q</span>
+        <span class="letra amarelo">u</span>
+        <span class="letra azul">e</span>
+
+        <div class="espaco"></div>
+
+        <!-- Palavra: une -->
+        <span class="letra vermelho">u</span>
+        <span class="letra amarelo">n</span>
+        <span class="letra azul">e</span>
+
+        <div class="espaco"></div>
+
+        <!-- Palavra: culturas -->
+        <span class="letra vermelho">c</span>
+        <span class="letra amarelo">u</span>
+        <span class="letra azul">l</span>
+        <span class="letra vermelho">t</span>
+        <span class="letra amarelo">u</span>
+        <span class="letra azul">r</span>
+        <span class="letra vermelho">a</span>
+        <span class="letra amarelo">s</span>
+    </div>
+
+    <!-- Grid do Dashboard -->
+    <div class="dashboard-grid">
+
+        <!-- Brasil -->
+        <div class="card-time">
+            <div class="header-time">
+                <div class="nome-time">🇧🇷 Brasil</div>
+                <div class="porcentagem">28%</div>
+            </div>
+            <div class="progresso-container">
+                <div class="barra-progresso" style="width: 28%; background: linear-gradient(90deg, #ca8a04, #22c55e)"></div>
+            </div>
+            <span class="tatica-tag">Ataque Total (4-3-3)</span>
+            <p class="tatica-info">Os pontas rápidos vão sufocar a defesa adversária. Chance alta de gols se mantiverem o ritmo.</p>
+        </div>
+
+        <!-- França -->
+        <div class="card-time">
+            <div class="header-time">
+                <div class="nome-time">🇫🇷 França</div>
+                <div class="porcentagem">24%</div>
+            </div>
+            <div class="progresso-container">
+                <div class="barra-progresso" style="width: 24%; background: linear-gradient(90deg, #2563eb, #dc2626)"></div>
+            </div>
+            <span class="tatica-tag">Contra-Ataque Veloz</span>
+            <p class="tatica-info">Defesa sólida que rouba a bola e aciona os atacantes em velocidade máxima. Muito perigoso.</p>
+        </div>
+
+        <!-- Argentina -->
+        <div class="card-time">
+            <div class="header-time">
+                <div class="nome-time">🇦🇷 Argentina</div>
+                <div class="porcentagem">19%</div>
+            </div>
+            <div class="progresso-container">
+                <div class="barra-progresso" style="width: 19%; background: linear-gradient(90deg, #38bdf8, #ffffff)"></div>
+            </div>
+            <span class="tatica-tag">Posse de Bola (4-4-2)</span>
+            <p class="tatica-info">Criação de jogadas pelo meio-campo com passes curtos, cansando o adversário até achar o espaço.</p>
+        </div>
+
+        <!-- Alemanha -->
+        <div class="card-time">
+            <div class="header-time">
+                <div class="nome-time">🇩🇪 Alemanha</div>
+                <div class="porcentagem">15%</div>
+            </div>
+            <div class="progresso-container">
+                <div class="barra-progresso" style="width: 15%; background: linear-gradient(90deg, #1e293b, #ca8a04)"></div>
+            </div>
+            <span class="tatica-tag">Pressão Alta</span>
+            <p class="tatica-info">Sufoca a saída de bola do rival desde o primeiro minuto. Exige muito preparo físico.</p>
+        </div>
+
+        <!-- Outras Seleções -->
+        <div class="card-time">
+            <div class="header-time">
+                <div class="nome-time">🌍 Outras Seleções</div>
+                <div class="porcentagem">14%</div>
+            </div>
+            <div class="progresso-container">
+                <div class="barra-progresso" style="width: 14%; background: #64748b;"></div>
+            </div>
+            <span class="tatica-tag">Fator Surpresa</span>
+            <p class="tatica-info">Equipes zebras apostando em defesas fechadas (retrancas) e bolas paradas para surpreender.</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
